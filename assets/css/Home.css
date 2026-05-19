@@ -1,0 +1,319 @@
+:root {
+    --bg-principal: #121212;
+    --bg-secundario: #1a1a1a;
+    --bg-tarjeta: #242424;
+    --color-acento: #d4af37;
+    --color-acento-hover: #b89428;
+    --texto-claro: #ffffff;
+    --texto-mutado: #a0a0a0;
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--bg-principal);
+    color: var(--texto-claro);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: #000000;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: background 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn:hover {
+    background-color: var(--color-acento-hover);
+    transform: translateY(-2px);
+}
+
+header {
+    background-color: rgba(18, 18, 18, 0.95);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #222;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--color-acento);
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a:hover {
+    color: var(--color-acento);
+    transition: color 0.3s;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
+        url('../../assets/imgs/heroImg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: var(--color-acento);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--texto-mutado);
+    margin-bottom: 30px;
+}
+
+/* --- SECCIONES GENERALES --- */
+.seccion {
+    padding: 100px 0;
+}
+
+.seccion-alt {
+    background-color: var(--bg-secundario);
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.titulo-seccion::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--color-acento);
+    margin: 15px auto 0;
+}
+
+/* --- SERVICIOS --- */
+.tabla-servicios {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabla-servicios tr {
+    border-bottom: 1px solid #333;
+}
+
+.tabla-servicios td {
+    padding: 20px 10px;
+}
+
+.servicio-info h3 {
+    font-size: 1.2rem;
+    color: var(--texto-claro);
+    margin-bottom: 5px;
+}
+
+.servicio-info p {
+    color: var(--texto-mutado);
+    font-size: 0.9rem;
+}
+
+.servicio-precio {
+    text-align: right;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--color-acento);
+    white-space: nowrap;
+}
+
+/* --- GALERÍA --- */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.galeria-item {
+    overflow: hidden;
+    border-radius: 4px;
+    position: relative;
+    aspect-ratio: 1 / 1;
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.1);
+}
+
+/* --- TESTIMONIOS --- */
+.testimonios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.testimonio-card {
+    background-color: var(--bg-tarjeta);
+    padding: 30px;
+    border-radius: 4px;
+    border-top: 3px solid var(--color-acento);
+}
+
+.estrellas {
+    color: var(--color-acento);
+    margin-bottom: 15px;
+}
+
+.testimonio-card p {
+    color: var(--texto-mutado);
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.cliente-nombre {
+    font-weight: bold;
+    font-size: 0.9.rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- INFO & HORARIOS --- */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    align-items: center;
+}
+
+.info-detalles h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: var(--color-acento);
+}
+
+.info-detalles p {
+    margin-bottom: 15px;
+    color: var(--texto-mutado);
+}
+
+.horarios-lista li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed #333;
+    color: var(--texto-mutado);
+}
+
+.horarios-lista span {
+    color: var(--texto-claro);
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 0.9rem;
+    color: var(--texto-mutado);
+    border-top: 1px solid #222;
+}
+
+footer p {
+    margin-bottom: 15px;
+}
+
+.redes-sociales a {
+    margin: 0 10px;
+    color: var(--texto-mutado);
+    transition: color 0.3s;
+}
+
+.redes-sociales a:hover {
+    color: var(--color-acento);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+        
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .seccion {
+        padding: 60px 0;
+    }
+}
